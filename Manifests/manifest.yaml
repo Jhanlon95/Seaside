@@ -10,22 +10,22 @@ Packages:
     ReleaseDate: 2026-11-30
     PackageUrl: https://github.com/Jhanlon95/Seaside/releases/download/v.1.8.0/Seaside_df4e11f8-2347-4a2d-b835-757aec63e15c_1_8_0.pthm
     Changelog:
-      - General view - Updating API version
-      - Grid view - Fixing HowLongToBeat section not disappearing if there is no data
-      - Detail, Grid view - Migrating from SuccessStorys to Playnite Achievements
-      - Detail, Grid view - Attempted to improve general performance
+      - Updating API version
+      - Fixing HowLongToBeat section not disappearing if there is no data in grid view
+      - Migrating from SuccessStorys to Playnite Achievements
+      - Attempted to improve general performance
   - Version: 1.7.0
     RequiredApiVersion: 2.6.0
     ReleaseDate: 2024-11-15
     PackageUrl: https://github.com/Jhanlon95/Seaside/releases/download/v1.7.0/Seaside_df4e11f8-2347-4a2d-b835-757aec63e15c_1_7_0.pthm
     Changelog:
-      - General view - Updating API version
-      - Detail, Grid view - Fixing Steam News tab integration
-      - Detail, Grid view - Added Player Count from Steam News add-on
-      - Detail, Grid view - Made the achievement toggle in ThemeModifier handle both
-      - Grid view - Fixing Banner's not respecting the toggle in ThemeModifier
-      - Grid view - Moved the achievement total from within the banner to inside the subtitle
-      - Grid view - Moved the completion status icon to the left most of the subtitle
+      - Updating API version
+      - Fixing Steam News tab integration for detail and grid view
+      - Added Player Count from Steam News add-on for detail and grid view
+      - Made the achievement toggle in ThemeModifier handle both for detail and grid view
+      - Fixing Banner's not respecting the toggle in ThemeModifier in grid view
+      - Moved the achievement total from within the banner to inside the subtitle in grid view
+      - Moved the completion status icon to the left most of the subtitle in grid view
   - Version: 1.6.9
     RequiredApiVersion: 2.4.0
     ReleaseDate: 2023-01-20
