@@ -20,34 +20,25 @@
                                            TextAlignment="Center" Margin="0,0,5,0">
                                     <TextBlock.Style>
                                         <Style TargetType="TextBlock" BasedOn="{StaticResource BaseTextBlockStyle}">
-                                            <Setter Property="Text" Value="{Binding Name, Converter={StaticResource ObjectToStringConverter}}" />
+                                            <Setter Property="Text" Value="{Binding Name, Mode=OneWay, Converter={StaticResource ObjectToStringConverter}, TargetNullValue={DynamicResource LOCNone}}" />
                                             <Setter Property="FontWeight" Value="Bold" />
                                             <Style.Triggers>
-                                                <DataTrigger Binding="{Binding Name, Converter={StaticResource ObjectToStringConverter}}" Value="{x:Null}">
-                                                    <Setter Property="Text" Value="{DynamicResource LOCNone}" />
-                                                </DataTrigger>
-                                                <DataTrigger Binding="{Binding Name, Converter={StaticResource ObjectToStringConverter}}" Value="">
+                                                <DataTrigger Binding="{Binding Name, Mode=OneWay, Converter={StaticResource ObjectToStringConverter}}" Value="">
                                                     <Setter Property="Text" Value="{DynamicResource LOCNone}" />
                                                 </DataTrigger>
                                             </Style.Triggers>
                                         </Style>
                                     </TextBlock.Style>
                                 </TextBlock>
-                                <Grid DockPanel.Dock="Left" Margin="0,0,10,0">
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto"/>
-                                    </Grid.ColumnDefinitions>
-                                    <Border Grid.Column="0" CornerRadius="7" Background="{DynamicResource DetailsViewGrouCountBackgroundBrush}"  Width="Auto">
-                                        <TextBlock Text="{Binding Items.Count, Mode=OneWay, StringFormat={}{0}}"
-                                               Foreground="{DynamicResource DetailsViewGroupCountTextBrush}"
-                                               FontSize="12" FontWeight="Bold"
-                                               VerticalAlignment="Center" HorizontalAlignment="Center"
-                                               Style="{DynamicResource BaseTextBlockStyle}"
-                                               TextAlignment="Center"
-                                               Visibility="{Settings ShowGroupCount}"
-                                               Margin="7,0,7,0"/>
-                                    </Border>
-                                </Grid>
+                                <Border DockPanel.Dock="Left" Margin="0,0,10,0" CornerRadius="7" Background="{DynamicResource DetailsViewGrouCountBackgroundBrush}" Width="Auto" Visibility="{Settings ShowGroupCount}">
+                                    <TextBlock Text="{Binding Items.Count, Mode=OneWay, StringFormat={}{0}}"
+                                           Foreground="{DynamicResource DetailsViewGroupCountTextBrush}"
+                                           FontSize="12" FontWeight="Bold"
+                                           VerticalAlignment="Center" HorizontalAlignment="Center"
+                                           Style="{DynamicResource BaseTextBlockStyle}"
+                                           TextAlignment="Center"
+                                           Margin="7,0,7,0"/>
+                                </Border>
                             </DockPanel>
                         </ExpanderEx.Header>
                         <ItemsPresenter />

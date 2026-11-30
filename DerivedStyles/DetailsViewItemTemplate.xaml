@@ -14,7 +14,7 @@
                         <DockPanel Margin="0">
                             <Image Name="PART_ImageIcon"
                                    Height="{Settings DetailsViewListIconSize}"
-                                   RenderOptions.BitmapScalingMode="Fant"
+                                   RenderOptions.BitmapScalingMode="LowQuality"
                                    DockPanel.Dock="Left" Margin="0,0,8,0" />
 
                             <StackPanel VerticalAlignment="Center" DockPanel.Dock="Right" Margin="0,10,0,0">
@@ -27,7 +27,7 @@
                                         Margin="0,-7"  
                                         Opacity="0" DockPanel.Dock="Right"
                                         Height="30"
-                                        RenderOptions.BitmapScalingMode="Fant" />
+                                        RenderOptions.BitmapScalingMode="LowQuality" />
 
                                     <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Name="PART_SsViewItem"
 											    Tag="{DynamicResource LibraryViewDisplayAchievements}" DockPanel.Dock="Right">
@@ -50,7 +50,7 @@
 											       Visibility="{Binding ElementName=SuccessStory_PluginViewItem, Path=Content.Visibility}"
 											       VerticalAlignment="Center" Margin="4,4,0,0" FontSize="11" ToolTip="Achievements Earned"/>
 
-                                        <ContentControl x:Name="SuccessStory_PluginViewItem" VerticalAlignment="Center" Margin="4,4,8,0" FontSize="12" ToolTip="Achievements Earned"/>
+                                        <ContentControl x:Name="SuccessStory_PluginViewItem" VerticalAlignment="Center" Margin="4,4,8,0" FontSize="12" ToolTip="Achievements Earned" />
 
                                     </StackPanel>
 
@@ -75,7 +75,7 @@
                                     </DockPanel>
                                 </DockPanel>
 
-                                <StackPanel  Margin="0,13,15,3" HorizontalAlignment="Stretch" VerticalAlignment="Bottom">
+                                <StackPanel Margin="0,13,15,3" HorizontalAlignment="Stretch" VerticalAlignment="Bottom">
 
                                     <Grid Margin="0">
                                         <Grid Margin="0">
@@ -127,7 +127,7 @@
                                                     <TextBlock Text="{Binding UserScore}" FontSize="11" FontFamily="{StaticResource FontIcoFont}">
                                                         <TextBlock.Style>
                                                             <Style TargetType="TextBlock">
-                                                                <Setter Property="Foreground" Value="{DynamicResource LessEighty}" />
+                                                                <Setter Property="Foreground" Value="{DynamicResource EightyBelow}" />
                                                                 <Style.Triggers>
                                                                     <DataTrigger Binding="{Binding UserScore}" Value="0">
                                                                         <Setter Property="Foreground" Value="{DynamicResource ThirtyBelow}"/>
@@ -354,84 +354,6 @@
                                                                     <DataTrigger Binding="{Binding UserScore}" Value="74">
                                                                         <Setter Property="Foreground" Value="{DynamicResource SeventyBelow}"/>
                                                                     </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="75">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="76">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="77">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="78">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="79">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="80">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="81">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="82">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="83">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="84">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="85">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="86">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="87">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="88">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="89">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="90">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="91">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="92">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="93">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="94">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="95">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="96">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="97">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="98">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="99">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
-                                                                    <DataTrigger Binding="{Binding UserScore}" Value="100">
-                                                                        <Setter Property="Foreground" Value="{DynamicResource EightyBelow}"/>
-                                                                    </DataTrigger>
                                                                 </Style.Triggers>
                                                             </Style>
                                                         </TextBlock.Style>
@@ -522,7 +444,6 @@
                         <Trigger Property="IsVisible" SourceName="PART_ImageIcon" Value="False">
                             <Setter Property="Height" TargetName="DuplicateHider_SourceSelector" Value="{Binding ActualHeight, ElementName=DisplayName, Mode=OneWay}"/>
                         </Trigger>
-                        <!--Fade in effect when mouse enters ListItem.-->
                         <Trigger Property="IsMouseOver" Value="True">
                             <Trigger.EnterActions>
                                 <BeginStoryboard>
@@ -539,7 +460,6 @@
                                     </Storyboard>
                                 </BeginStoryboard>
                             </Trigger.EnterActions>
-                            <!--Fade out effect when mouse leaves ListItem.-->
                             <Trigger.ExitActions>
                                 <BeginStoryboard>
                                     <Storyboard>
@@ -566,15 +486,6 @@
         x:Key="DuplicateHider_IconContentControlStyle"
         BasedOn="{StaticResource {x:Type ContentControl}}"
         TargetType="ContentControl">
-        <Style.Resources>
-            <DropShadowEffect
-                x:Key="glowEffect"
-                BlurRadius="8"
-                Opacity="1"
-                RenderingBias="Quality"
-                ShadowDepth="0"
-                Color="{DynamicResource GlyphColor}" />
-        </Style.Resources>
         <Setter Property="BorderBrush" Value="{x:Null}" />
         <Setter Property="Foreground" Value="{x:Null}" />
         <Setter Property="Background" Value="{x:Null}" />
@@ -592,13 +503,6 @@
                         </Border>
                         <StackPanel Orientation="Horizontal" Opacity="{Binding Game.IsInstalled, Converter={StaticResource OpacityBoolConverter}}">
                             <Image Source="{Binding Icon}" RenderOptions.BitmapScalingMode="Fant" Margin="3"/>
-                            <TextBlock x:Name="SourceText" Text="{Binding SourceName}" Style="{DynamicResource BaseTextBlockStyle}" VerticalAlignment="Center"
-                                       TextAlignment="Center" Width="70" 
-                                       TextTrimming="CharacterEllipsis">
-                                <TextBlock.LayoutTransform>
-                                    <ScaleTransform x:Name="SourceNameScale" ScaleX="0"/>
-                                </TextBlock.LayoutTransform>
-                            </TextBlock>
                         </StackPanel>
                     </Grid>
                     <ControlTemplate.Triggers>
@@ -606,29 +510,6 @@
                             <Setter Property="Border.Visibility" Value="Visible" TargetName="IconBackground"/>
                             <Setter Property="Border.Background" Value="{DynamicResource OpaqueHighlightBrushBright}" TargetName="IconBackground"/>
                             <Setter Property="Border.Opacity" Value="1" TargetName="IconBackground"/>
-                            <Setter Property="Effect" Value="{StaticResource glowEffect}" />
-                            <Trigger.EnterActions>
-                                <BeginStoryboard>
-                                    <Storyboard>
-                                        <DoubleAnimation Storyboard.TargetName="SourceNameScale" Storyboard.TargetProperty="(ScaleTransform.ScaleX)" Duration="0:0:0.15" To="1">
-                                            <DoubleAnimation.EasingFunction>
-                                                <QuadraticEase EasingMode="EaseOut"/>
-                                            </DoubleAnimation.EasingFunction>
-                                        </DoubleAnimation>
-                                    </Storyboard>
-                                </BeginStoryboard>
-                            </Trigger.EnterActions>
-                            <Trigger.ExitActions>
-                                <BeginStoryboard>
-                                    <Storyboard>
-                                        <DoubleAnimation Storyboard.TargetName="SourceNameScale" Storyboard.TargetProperty="(ScaleTransform.ScaleX)" Duration="0:0:0.15" To="0">
-                                            <DoubleAnimation.EasingFunction>
-                                                <QuadraticEase EasingMode="EaseIn"/>
-                                            </DoubleAnimation.EasingFunction>
-                                        </DoubleAnimation>
-                                    </Storyboard>
-                                </BeginStoryboard>
-                            </Trigger.ExitActions>
                         </Trigger>
                         <DataTrigger Binding="{Binding IsCurrent}" Value="True">
                             <Setter Property="Border.Visibility" Value="Visible" TargetName="IconBackground"/>

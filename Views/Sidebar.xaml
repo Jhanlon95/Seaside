@@ -16,7 +16,7 @@
                                     DockPanel.Dock="Top" Padding="5" Cursor="Hand"
                                     WindowChrome.IsHitTestVisibleInChrome="True">
                                 <Image Source="{ThemeFile 'Images/applogo.png'}"
-                                       RenderOptions.BitmapScalingMode="Fant" />
+                                       RenderOptions.BitmapScalingMode="LowQuality" />
                             </Border>
 
                             <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Hidden"

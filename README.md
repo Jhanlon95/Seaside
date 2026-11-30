@@ -1,6 +1,8 @@
 # Seaside
 Playnite theme that uses blues that remind me of a nice blue sea
 
+[![Downloads](https://img.shields.io/github/downloads/jhanlon95/Seaside/total?style=for-the-badge&label=Total%20Downloads&color=9C27B0)](https://github.com/Jhanlon95/Seaside/releases)
+
 # My Settings
 ## These are the settings I use to make my theme look like it does in the screenshots
 
@@ -12,8 +14,8 @@ https://github.com/felixkmh/ThemeExtras-for-Playnite
 ### Theme Modifier
 https://github.com/Lacro59/playnite-thememodifier-plugin
 
-### SuccessStory
-https://github.com/Lacro59/playnite-successstory-plugin
+### PlayniteAchievements
+https://github.com/justin-delano/PlayniteAchievements
 
 ### HowLongToBeat
 https://github.com/Lacro59/playnite-howlongtobeat-plugin

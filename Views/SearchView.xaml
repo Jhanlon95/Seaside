@@ -8,7 +8,7 @@
     <DataTemplate x:Key="SearchWindowGameItemTemplate">
         <DockPanel Margin="5,5,5,5">
             <Image VerticalAlignment="Center" Height="32" Width="32" DockPanel.Dock="Left"
-                   RenderOptions.BitmapScalingMode="Fant">
+                   RenderOptions.BitmapScalingMode="LowQuality">
                 <Image.Source>
                     <PriorityBinding>
                         <Binding Path="GameView.IconObject" Converter="{StaticResource NullToDependencyPropertyUnsetConverter}"  />
@@ -42,7 +42,7 @@
                         </TextBlock.Style>
                     </TextBlock>
                     <Image VerticalAlignment="Center" Height="18" Width="18"
-                           RenderOptions.BitmapScalingMode="Fant" Margin="5,0,5,0"
+                           RenderOptions.BitmapScalingMode="LowQuality" Margin="5,0,5,0"
                            Source="{Binding GameView.LibraryIcon}"
                            Opacity="0.90"
                            Visibility="{Binding Source, RelativeSource={RelativeSource Self}, Converter={StaticResource NullToVisibilityConverter}}"/>

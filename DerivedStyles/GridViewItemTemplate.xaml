@@ -15,19 +15,6 @@
                         <StackPanel Name="PART_PanelHost"
                                     d:DataContext="{x:Static DesignMainViewModel.DesignSelectedGameIntance}">
                             <Grid Width="{Settings GridItemWidth}">
-                                <Grid.Style>
-                                    <Style TargetType="Grid">
-                                        <Style.Triggers>
-                                            <DataTrigger Binding="{Binding ElementName=Mask, Path=Tag}" Value="True">
-                                                <Setter Property="OpacityMask">
-                                                    <Setter.Value>
-                                                        <VisualBrush Visual="{Binding ElementName=Mask}"/>
-                                                    </Setter.Value>
-                                                </Setter>
-                                            </DataTrigger>
-                                        </Style.Triggers>
-                                    </Style>
-                                </Grid.Style>
                                 <Grid.RowDefinitions>
                                     <RowDefinition Height="Auto" />
                                     <RowDefinition Height="Auto" />
@@ -72,11 +59,11 @@
 									
 									<ContentControl x:Name="ThemeExtras_Banner"
 									Visibility="{PluginStatus Plugin=felixkmh_Extras_Plugin, Status=Installed}"
-									RenderOptions.BitmapScalingMode="Fant"/>
+									RenderOptions.BitmapScalingMode="LowQuality"/>
 								</StackPanel>
 
                                 <Image Name="PART_ImageCover" Grid.Row="1" Height="{Settings GridItemHeight}"
-                                       RenderOptions.BitmapScalingMode="Fant" StretchDirection="Both"
+                                       RenderOptions.BitmapScalingMode="LowQuality" StretchDirection="Both"
                                        HorizontalAlignment="Center" VerticalAlignment="Top"
                                        Stretch="{Settings CoverArtStretch}" />
 
@@ -103,7 +90,7 @@
                                     <DockPanel HorizontalAlignment="Right" VerticalAlignment="Top" Margin="5">
 
                                         <Border DockPanel.Dock="Right" CornerRadius="8" Background="{DynamicResource OpaqueGrayHighlightBrush}">
-                                            <ContentControl x:Name="DuplicateHider_SourceSelector1" RenderOptions.BitmapScalingMode="Fant" Visibility="Visible" MaxHeight="25"/>
+                                            <ContentControl x:Name="DuplicateHider_SourceSelector1" RenderOptions.BitmapScalingMode="LowQuality" Visibility="Visible" MaxHeight="25"/>
                                         </Border>
                                     </DockPanel>
                                     <Viewbox VerticalAlignment="Bottom" HorizontalAlignment="Center"
@@ -137,14 +124,7 @@
                                            VerticalAlignment="Center"
                                            Width="{Settings GridItemWidth}"
                                            Padding="2,8,2,3"
-                                           Visibility="{Settings ShowNamesUnderCovers}">
-                                    <TextBlock.Effect>
-                                        <DropShadowEffect ShadowDepth="2" RenderingBias="Quality" Color="{DynamicResource BlackColor}"/>
-                                    </TextBlock.Effect>
-                                    <TextBlock.CacheMode>
-                                            <BitmapCache RenderAtScale="2" SnapsToDevicePixels="True"/>
-                                    </TextBlock.CacheMode>
-                                </TextBlock>
+                                           Visibility="{Settings ShowNamesUnderCovers}" />
                             </Border>
                             <DockPanel Width="{Settings GridItemWidth}" Visibility="{DynamicResource GridViewCoverSubtitleVisibility}">
                                 <TextBlock Text="&#xF000;" HorizontalAlignment="Right" Foreground="{DynamicResource FavouriteIconBackgroundBrush}"
@@ -249,7 +229,7 @@
 												<MultiDataTrigger>
 													<MultiDataTrigger.Conditions>
 														<Condition Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="True"/>
-														<Condition Binding="{PluginSettings Plugin=SuccessStory, Path=EnableIntegrationViewItem}" Value="True" />
+														<Condition Binding="{PluginSettings Plugin=PlayniteAchievements, Path=EnableIntegrationViewItem}" Value="True" />
 													</MultiDataTrigger.Conditions>
 													<Setter Property="Visibility" Value="Visible" />
 												</MultiDataTrigger>
@@ -258,17 +238,10 @@
                                     </StackPanel.Style>
 
                                     <TextBlock Text="&#xEDD7;" FontFamily="{DynamicResource FontIcoFont}"
-											       Visibility="{Binding ElementName=SuccessStory_PluginViewItem, Path=Content.Visibility}"
+											       Visibility="{Binding ElementName=PlayniteAchievements_PluginViewItem, Path=Content.Visibility}"
 											       VerticalAlignment="Center" Foreground="White" Margin="4,0,0,0" FontSize="11" ToolTip="Achievements Earned"/>
 
-                                    <ContentControl x:Name="SuccessStory_PluginViewItem" Foreground="white" VerticalAlignment="Center" Margin="4,0,8,0" FontSize="12" ToolTip="Achievements Earned">
-                                        <ContentControl.Effect>
-                                            <DropShadowEffect ShadowDepth="3" RenderingBias="Quality" Color="{DynamicResource BlackColor}" />
-                                        </ContentControl.Effect>
-                                        <ContentControl.CacheMode>
-                                            <BitmapCache RenderAtScale="1" SnapsToDevicePixels="True"/>
-                                        </ContentControl.CacheMode>
-                                    </ContentControl>
+                                    <ContentControl x:Name="PlayniteAchievements_PluginViewItem" Foreground="white" VerticalAlignment="Center" Margin="4,0,8,0" FontSize="12" ToolTip="Achievements Earned" />
 
                                 </StackPanel>
                             </DockPanel>

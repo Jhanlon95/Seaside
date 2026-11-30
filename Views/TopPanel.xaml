@@ -221,7 +221,7 @@
                                             DockPanel.Dock="Left" Width="60" Height="60" Margin="6,2,1,2" Cursor="Hand"
                                             WindowChrome.IsHitTestVisibleInChrome="True">
                                         <Image Source="{ThemeFile 'Images/applogo.png'}"
-                                               RenderOptions.BitmapScalingMode="Fant"/>
+                                               RenderOptions.BitmapScalingMode="LowQuality"/>
                                     </Border>
                                 </DockPanel>
 

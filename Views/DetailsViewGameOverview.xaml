@@ -145,8 +145,8 @@
                                 <DockPanel Margin="0,0,0,15" Grid.Row="2" Background="Transparent">
                                     <StackPanel VerticalAlignment="Bottom" DockPanel.Dock="Left">
                                         <DockPanel>
-                                            <Image Name="PART_ImageIcon" MaxHeight="48" MaxWidth="48" DockPanel.Dock="Left" 
-                                                   Margin="0,0,10,0" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="Fant">
+												<Image Name="PART_ImageIcon" MaxHeight="48" MaxWidth="48" DockPanel.Dock="Left" 
+													   Margin="0,0,10,0" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="LowQuality">
                                                 <Image.Effect>
                                                     <DropShadowEffect BlurRadius="15" ShadowDepth="0" Color="#0d0d0d" Opacity="0.20"/>
                                                 </Image.Effect>
@@ -213,12 +213,12 @@
                                                     </Style>
                                                 </ContentControl.Style>
                                             </ContentControl>
-                                            <ContentControl x:Name="SuccessStory_PluginButton" Height="40" VerticalAlignment="Center" Margin="10,0,0,0" DockPanel.Dock="Left" >
+                                            <ContentControl x:Name="PlayniteAchievements_PluginButton" Height="40" VerticalAlignment="Center" Margin="10,0,0,0" DockPanel.Dock="Left" >
                                                 <ContentControl.Style>
                                                     <Style TargetType="ContentControl">
                                                         <Setter Property="Visibility" Value="Collapsed" />
                                                         <Style.Triggers>
-                                                            <DataTrigger Binding="{PluginSettings Plugin=SuccessStory, Path=EnableIntegrationButton, FallbackValue=False}" Value="True">
+                                                            <DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=EnableIntegrationButton, FallbackValue=False}" Value="True">
                                                                 <Setter Property="Visibility" Value="Visible" />
                                                             </DataTrigger>
                                                         </Style.Triggers>
@@ -257,9 +257,9 @@
                                                     </Style.Triggers>
                                                 </Style>
                                             </Border.Style>
-                                            <Image Name="PART_ImageCover" Height="{Settings GameDetailsCoverHeight}" 
-                                               StretchDirection="Both" Stretch="Uniform" HorizontalAlignment="Right"
-                                               RenderOptions.BitmapScalingMode="Fant" />
+											<Image Name="PART_ImageCover" Height="{Settings GameDetailsCoverHeight}" 
+											   StretchDirection="Both" Stretch="Uniform" HorizontalAlignment="Right"
+											   RenderOptions.BitmapScalingMode="LowQuality" />
                                         </Border>
 
                                         <ContentControl x:Name="BackgroundChanger_PluginCoverImage"
@@ -403,7 +403,7 @@
                                                 <Style TargetType="{x:Type DockPanel}">
                                                     <Setter Property="Visibility" Value="Collapsed" />
                                                     <Style.Triggers>
-                                                        <DataTrigger Binding="{PluginSettings Plugin=SuccessStory, Path=HasData, FallbackValue=False}" Value="True">
+                                                        <DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasData, FallbackValue=False}" Value="True">
                                                             <Setter Property="Visibility" Value="Visible" />
                                                         </DataTrigger>
                                                     </Style.Triggers>
@@ -414,15 +414,15 @@
                                             </Viewbox>
 
                                             <StackPanel Margin="7,0,20,0" VerticalAlignment="Center">
-                                                <Label Content="{DynamicResource LOCSuccessStoryAchievements}" Foreground="{DynamicResource DetailsViewDetailsLabelForegroundBrush}" />
+                                                <Label Content="Achievements" Foreground="{DynamicResource DetailsViewDetailsLabelForegroundBrush}" />
                                                 <DockPanel>
                                                     <DockPanel MinWidth="40">
-                                                        <TextBlock Text="{PluginSettings Plugin=SuccessStory, Path=Unlocked, FallbackValue='-'}"/>
+                                                        <TextBlock Text="{PluginSettings Plugin=PlayniteAchievements, Path=Unlocked, FallbackValue='-'}"/>
                                                         <TextBlock Text="/"/>
-                                                        <TextBlock Text="{PluginSettings Plugin=SuccessStory, Path=Total, FallbackValue='-'}"/>
+                                                        <TextBlock Text="{PluginSettings Plugin=PlayniteAchievements, Path=Total, FallbackValue='-'}"/>
                                                     </DockPanel>
                                                     <ProgressBar x:Name="progressBar" FontSize="10" Margin="5,0,0,0"
-                                                                Maximum="{PluginSettings Plugin=SuccessStory, Path=Total, FallbackValue=0}" Value="{PluginSettings Plugin=SuccessStory, Path=Unlocked, FallbackValue=0}" HorizontalAlignment="Left"
+                                                                Maximum="{PluginSettings Plugin=PlayniteAchievements, Path=Total, FallbackValue=0}" Value="{PluginSettings Plugin=PlayniteAchievements, Path=Unlocked, FallbackValue=0}" HorizontalAlignment="Left"
                                                                 Background="#99ffffff" Foreground="{DynamicResource DetailsIconsBackgroundBrush}" Width="60" Height="10" Style="{DynamicResource RoundedProgressBar}">
                                                         <ProgressBar.Resources>
                                                             <Style x:Key="RoundedProgressBar" TargetType="ProgressBar">
@@ -679,28 +679,28 @@
                                             </StackPanel>
                                         </TabItem>
 
-                                        <!--region SuccessStory-->
+                                        <!--region PlayniteAchievements-->
                                         <TabItem>
                                             <TabItem.Style>
                                                 <Style TargetType="TabItem" BasedOn="{StaticResource {x:Type TabItem}}">
                                                     <Setter Property="Visibility" Value="Collapsed" />
                                                     <Style.Triggers>
-                                                        <DataTrigger Binding="{PluginSettings Plugin=SuccessStory, Path=HasData, FallbackValue=False}" Value="True">
+                                                        <DataTrigger Binding="{PluginSettings Plugin=PlayniteAchievements, Path=HasData, FallbackValue=False}" Value="True">
                                                             <Setter Property="Visibility" Value="Visible" />
                                                         </DataTrigger>
                                                     </Style.Triggers>
                                                 </Style>
                                             </TabItem.Style>
                                             <TabItem.Header>
-                                                <TextBlock Text="{DynamicResource LOCSuccessStoryAchievements}" Style="{DynamicResource DetailsViewTabHeaderStyle}" />
+                                                <TextBlock Text="{DynamicResource LOCPlayniteAchievements}" Style="{DynamicResource DetailsViewTabHeaderStyle}" />
                                             </TabItem.Header>
                                             <StackPanel Orientation="Vertical" Background="{TemplateBinding Background}" Margin="0,15,0,0">
-                                                <ContentControl x:Name="SuccessStory_PluginProgressBar" />
-                                                <ContentControl x:Name="SuccessStory_PluginCompactUnlocked" Margin="0,10,20,0" />
-                                                <ContentControl x:Name="SuccessStory_PluginCompactLocked" Margin="0,10,20,0" />
-                                                <ContentControl x:Name="SuccessStory_PluginUserStats" Margin="0,10,20,0" />
-                                                <ContentControl x:Name="SuccessStory_PluginList" Margin="0,10,20,0" MinHeight="550" />
-                                                <ContentControl x:Name="SuccessStory_PluginChart" Margin="0,10,20,0" />
+                                                <ContentControl x:Name="PlayniteAchievements_PluginProgressBar" />
+                                                <ContentControl x:Name="PlayniteAchievements_PluginCompactUnlocked" Margin="0,10,20,0" />
+                                                <ContentControl x:Name="PlayniteAchievements_PluginCompactLocked" Margin="0,10,20,0" />
+                                                <ContentControl x:Name="PlayniteAchievements_PluginUserStats" Margin="0,10,20,0" />
+                                                <ContentControl x:Name="PlayniteAchievements_PluginList" Margin="0,10,20,0" MinHeight="550" />
+                                                <ContentControl x:Name="PlayniteAchievements_PluginChart" Margin="0,10,20,0" />
                                             </StackPanel>
                                         </TabItem>
                                         <!--endregion-->

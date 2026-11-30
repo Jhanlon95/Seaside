@@ -5,10 +5,10 @@ Recommendations:
   Features:
   - Floating SourceSelelctor
   - SourceSelector in DetailsList
-- AddonName: SuccessStory
-  AddonId: playnite-successstory-plugin
+- AddonName: Playnite Achievements
+  AddonId: PlayniteAchievements
   Features:
-  - View Achievements for your games on muliple platforms
+  - View Achievements for your games on multiple platforms
   - Visible graphs to see your unlock rate
 - AddonName: HowLongToBeat
   AddonId: playnite-howlongtobeat-plugin
