@@ -692,7 +692,7 @@
                                                 </Style>
                                             </TabItem.Style>
                                             <TabItem.Header>
-                                                <TextBlock Text="{DynamicResource LOCPlayniteAchievements}" Style="{DynamicResource DetailsViewTabHeaderStyle}" />
+                                                <TextBlock Text="Achievements" Style="{DynamicResource DetailsViewTabHeaderStyle}" />
                                             </TabItem.Header>
                                             <StackPanel Orientation="Vertical" Background="{TemplateBinding Background}" Margin="0,15,0,0">
                                                 <ContentControl x:Name="PlayniteAchievements_PluginProgressBar" />

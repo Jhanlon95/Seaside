@@ -31,8 +31,11 @@
                                            TextAlignment="Center" Margin="0,0,5,0" FontWeight="Bold">
                                     <TextBlock.Style>
                                         <Style TargetType="TextBlock" BasedOn="{StaticResource BaseTextBlockStyle}">
-                                            <Setter Property="Text" Value="{Binding Name, Mode=OneWay, Converter={StaticResource ObjectToStringConverter}, TargetNullValue={DynamicResource LOCNone}}" />
+                                            <Setter Property="Text" Value="{Binding Name, Mode=OneWay, Converter={StaticResource ObjectToStringConverter}}" />
                                             <Style.Triggers>
+                                                <DataTrigger Binding="{Binding Name, Mode=OneWay}" Value="{x:Null}">
+                                                    <Setter Property="Text" Value="{DynamicResource LOCNone}" />
+                                                </DataTrigger>
                                                 <DataTrigger Binding="{Binding Name, Mode=OneWay, Converter={StaticResource ObjectToStringConverter}}" Value="">
                                                     <Setter Property="Text" Value="{DynamicResource LOCNone}" />
                                                 </DataTrigger>

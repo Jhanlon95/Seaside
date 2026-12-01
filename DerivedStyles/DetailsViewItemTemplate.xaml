@@ -38,7 +38,7 @@
                                                     <MultiDataTrigger>
                                                         <MultiDataTrigger.Conditions>
                                                             <Condition Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="True"/>
-                                                            <Condition Binding="{PluginSettings Plugin=SuccessStory, Path=EnableIntegrationViewItem}" Value="True" />
+                                                            <Condition Binding="{PluginSettings Plugin=PlayniteAchievements, Path=EnableIntegrationViewItem}" Value="True" />
                                                         </MultiDataTrigger.Conditions>
                                                         <Setter Property="Visibility" Value="Visible" />
                                                     </MultiDataTrigger>
@@ -47,10 +47,10 @@
                                         </StackPanel.Style>
 
                                         <TextBlock Text="&#xEDD7;" FontFamily="{DynamicResource FontIcoFont}"
-											       Visibility="{Binding ElementName=SuccessStory_PluginViewItem, Path=Content.Visibility}"
+											       Visibility="{Binding ElementName=PlayniteAchievements_PluginViewItem, Path=Content.Visibility}"
 											       VerticalAlignment="Center" Margin="4,4,0,0" FontSize="11" ToolTip="Achievements Earned"/>
 
-                                        <ContentControl x:Name="SuccessStory_PluginViewItem" VerticalAlignment="Center" Margin="4,4,8,0" FontSize="12" ToolTip="Achievements Earned" />
+                                        <ContentControl x:Name="PlayniteAchievements_PluginViewItem" VerticalAlignment="Center" Margin="4,4,8,0" FontSize="12" ToolTip="Achievements Earned" />
 
                                     </StackPanel>
 
